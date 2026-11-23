@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "cards": [
     {
       "repo": "aaif-goose/goose",
       "claimed": false,
       "card": {
         "name": "goose",
-        "title": "Repository · v1.59.2",
+        "title": "Repository · v1.60.2",
         "oneLiner": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "domain": "goose-docs.ai",
@@ -23,7 +23,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener\">aaif-goose/goose</a></td></tr><tr><th>Version</th><td>v1.59.2</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://goose-docs.ai/\" target=\"_blank\" rel=\"noopener\">goose-docs.ai</a></td></tr><tr><th>Topics</th><td><span class=\"tag\">acp</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-agents</span> <span class=\"tag\">mcp</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener\">aaif-goose/goose</a></td></tr><tr><th>Version</th><td>v1.60.2</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://goose-docs.ai/\" target=\"_blank\" rel=\"noopener\">goose-docs.ai</a></td></tr><tr><th>Topics</th><td><span class=\"tag\">acp</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-agents</span> <span class=\"tag\">mcp</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
@@ -40,7 +40,7 @@
       "claimed": false,
       "card": {
         "name": "GitHub",
-        "title": "MCP server · v2.1.0",
+        "title": "MCP server · v2.2.0",
         "oneLiner": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
         "description": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
         "domain": "github.com/github",
@@ -60,7 +60,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/github/github-mcp-server\" target=\"_blank\" rel=\"noopener\">github/github-mcp-server</a></td></tr><tr><th>Version</th><td>v2.1.0</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>MCP Registry</th><td><code>io.github.github/github-mcp-server</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">github</span> <span class=\"tag\">mcp</span> <span class=\"tag\">mcp-server</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/github/github-mcp-server\" target=\"_blank\" rel=\"noopener\">github/github-mcp-server</a></td></tr><tr><th>Version</th><td>v2.2.0</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>MCP Registry</th><td><code>io.github.github/github-mcp-server</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">github</span> <span class=\"tag\">mcp</span> <span class=\"tag\">mcp-server</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
@@ -77,7 +77,7 @@
       "claimed": false,
       "card": {
         "name": "playwright-mcp",
-        "title": "MCP server · v0.0.85",
+        "title": "MCP server · v0.0.86",
         "oneLiner": "Playwright Tools for MCP",
         "description": "Playwright Tools for MCP",
         "domain": "npmjs.com",
@@ -97,7 +97,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Playwright Tools for MCP</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/microsoft/playwright-mcp\" target=\"_blank\" rel=\"noopener\">microsoft/playwright-mcp</a></td></tr><tr><th>Version</th><td>v0.0.85</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://www.npmjs.com/package/@playwright/mcp\" target=\"_blank\" rel=\"noopener\">www.npmjs.com/package/@playwright/mcp</a></td></tr><tr><th>MCP Registry</th><td><code>io.github.microsoft/playwright-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>@playwright/mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">mcp</span> <span class=\"tag\">playwright</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Playwright Tools for MCP</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/microsoft/playwright-mcp\" target=\"_blank\" rel=\"noopener\">microsoft/playwright-mcp</a></td></tr><tr><th>Version</th><td>v0.0.86</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://www.npmjs.com/package/@playwright/mcp\" target=\"_blank\" rel=\"noopener\">www.npmjs.com/package/@playwright/mcp</a></td></tr><tr><th>MCP Registry</th><td><code>io.github.microsoft/playwright-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>@playwright/mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">mcp</span> <span class=\"tag\">playwright</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
@@ -428,7 +428,7 @@
       "claimed": true,
       "card": {
         "name": "claude-faf-mcp",
-        "title": "MCP server · v7.2.1",
+        "title": "MCP server · v7.2.2",
         "oneLiner": "Persistent project context for Claude — define once, never re-explain.",
         "description": "Persistent project context for Claude — define once, never re-explain. The FAF Context MCP for Claude Desktop and Claude Code.",
         "domain": "faf.one",
@@ -449,7 +449,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Persistent project context for Claude — define once, never re-explain. The FAF Context MCP for Claude Desktop and Claude Code.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/Wolfe-Jam/claude-faf-mcp\" target=\"_blank\" rel=\"noopener\">Wolfe-Jam/claude-faf-mcp</a></td></tr><tr><th>Agent ID</th><td><code>did:web:faf.one:claude-faf-mcp</code></td></tr><tr><th>Publisher</th><td>WolfeJAM</td></tr><tr><th>Version</th><td>v7.2.1</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>Homepage</th><td><a href=\"https://faf.one/\" target=\"_blank\" rel=\"noopener\">faf.one</a></td></tr><tr><th>MCP Registry</th><td><code>one.faf/claude-faf-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>claude-faf-mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">agents-md</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-context</span> <span class=\"tag\">ai-readiness</span> <span class=\"tag\">anthropic</span> <span class=\"tag\">claude</span> <span class=\"tag\">claude-ai</span> <span class=\"tag\">claude-desktop</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Persistent project context for Claude — define once, never re-explain. The FAF Context MCP for Claude Desktop and Claude Code.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/Wolfe-Jam/claude-faf-mcp\" target=\"_blank\" rel=\"noopener\">Wolfe-Jam/claude-faf-mcp</a></td></tr><tr><th>Agent ID</th><td><code>did:web:faf.one:claude-faf-mcp</code></td></tr><tr><th>Publisher</th><td>WolfeJAM</td></tr><tr><th>Version</th><td>v7.2.2</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>Homepage</th><td><a href=\"https://faf.one/\" target=\"_blank\" rel=\"noopener\">faf.one</a></td></tr><tr><th>MCP Registry</th><td><code>one.faf/claude-faf-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>claude-faf-mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">agents-md</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-context</span> <span class=\"tag\">ai-readiness</span> <span class=\"tag\">anthropic</span> <span class=\"tag\">claude</span> <span class=\"tag\">claude-ai</span> <span class=\"tag\">claude-desktop</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
@@ -544,7 +544,7 @@
       "claimed": true,
       "card": {
         "name": "Gemini FAF",
-        "title": "MCP server · v3.3.1",
+        "title": "MCP server · v3.3.3",
         "oneLiner": "Persistent project context for Google Gemini, from your IANA-registered project.faf.",
         "description": "Persistent project context for Google Gemini, from your IANA-registered project.faf.",
         "domain": "faf.one",
@@ -565,7 +565,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Persistent project context for Google Gemini, from your IANA-registered project.faf.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/Wolfe-Jam/gemini-faf-mcp\" target=\"_blank\" rel=\"noopener\">Wolfe-Jam/gemini-faf-mcp</a></td></tr><tr><th>Agent ID</th><td><code>urn:air:faf.one:agent:gemini-faf-mcp</code></td></tr><tr><th>Version</th><td>v3.3.1</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>Homepage</th><td><a href=\"https://faf.one/\" target=\"_blank\" rel=\"noopener\">faf.one</a></td></tr><tr><th>MCP Registry</th><td><code>one.faf/gemini-faf-mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">agents-md</span> <span class=\"tag\">ai-context</span> <span class=\"tag\">ai-readiness</span> <span class=\"tag\">context-engineering</span> <span class=\"tag\">crates-io</span> <span class=\"tag\">developer-tools</span> <span class=\"tag\">faf</span> <span class=\"tag\">gemini</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Persistent project context for Google Gemini, from your IANA-registered project.faf.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/Wolfe-Jam/gemini-faf-mcp\" target=\"_blank\" rel=\"noopener\">Wolfe-Jam/gemini-faf-mcp</a></td></tr><tr><th>Agent ID</th><td><code>urn:air:faf.one:agent:gemini-faf-mcp</code></td></tr><tr><th>Version</th><td>v3.3.3</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>Homepage</th><td><a href=\"https://faf.one/\" target=\"_blank\" rel=\"noopener\">faf.one</a></td></tr><tr><th>MCP Registry</th><td><code>one.faf/gemini-faf-mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">agents-md</span> <span class=\"tag\">ai-context</span> <span class=\"tag\">ai-readiness</span> <span class=\"tag\">context-engineering</span> <span class=\"tag\">crates-io</span> <span class=\"tag\">developer-tools</span> <span class=\"tag\">faf</span> <span class=\"tag\">gemini</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
