@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-15",
   "cards": [
     {
       "repo": "aaif-goose/goose",
       "claimed": false,
       "card": {
         "name": "goose",
-        "title": "Repository · v1.62.0",
+        "title": "Repository · v1.63.0",
         "oneLiner": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
         "domain": "goose-docs.ai",
@@ -23,7 +23,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener\">aaif-goose/goose</a></td></tr><tr><th>Version</th><td>v1.62.0</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://goose-docs.ai/\" target=\"_blank\" rel=\"noopener\">goose-docs.ai</a></td></tr><tr><th>Topics</th><td><span class=\"tag\">acp</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-agents</span> <span class=\"tag\">mcp</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/aaif-goose/goose\" target=\"_blank\" rel=\"noopener\">aaif-goose/goose</a></td></tr><tr><th>Version</th><td>v1.63.0</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://goose-docs.ai/\" target=\"_blank\" rel=\"noopener\">goose-docs.ai</a></td></tr><tr><th>Topics</th><td><span class=\"tag\">acp</span> <span class=\"tag\">ai</span> <span class=\"tag\">ai-agents</span> <span class=\"tag\">mcp</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
@@ -77,7 +77,7 @@
       "claimed": false,
       "card": {
         "name": "playwright-mcp",
-        "title": "MCP server · v0.0.86",
+        "title": "MCP server · v0.0.87",
         "oneLiner": "Playwright Tools for MCP",
         "description": "Playwright Tools for MCP",
         "domain": "npmjs.com",
@@ -97,7 +97,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Playwright Tools for MCP</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/microsoft/playwright-mcp\" target=\"_blank\" rel=\"noopener\">microsoft/playwright-mcp</a></td></tr><tr><th>Version</th><td>v0.0.86</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://www.npmjs.com/package/@playwright/mcp\" target=\"_blank\" rel=\"noopener\">www.npmjs.com/package/@playwright/mcp</a></td></tr><tr><th>MCP Registry</th><td><code>io.github.microsoft/playwright-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>@playwright/mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">mcp</span> <span class=\"tag\">playwright</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Playwright Tools for MCP</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/microsoft/playwright-mcp\" target=\"_blank\" rel=\"noopener\">microsoft/playwright-mcp</a></td></tr><tr><th>Version</th><td>v0.0.87</td></tr><tr><th>License</th><td>Apache-2.0</td></tr><tr><th>Homepage</th><td><a href=\"https://www.npmjs.com/package/@playwright/mcp\" target=\"_blank\" rel=\"noopener\">www.npmjs.com/package/@playwright/mcp</a></td></tr><tr><th>MCP Registry</th><td><code>io.github.microsoft/playwright-mcp</code></td></tr><tr><th>Package (npm)</th><td><code>@playwright/mcp</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">mcp</span> <span class=\"tag\">playwright</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
