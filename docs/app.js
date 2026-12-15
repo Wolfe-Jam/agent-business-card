@@ -133,7 +133,7 @@ for (const [id, name, dflt] of [["theme-seg", "theme", "auto"], ["layout-seg", "
 // The README badge: the ink badge, linking to this business card's share link.
 function badgeMarkdown() {
   const base = `${location.origin}${location.pathname}`;
-  return `[![Business card · Get yours →](${base}badge.svg)](${share.value})`;
+  return `[![Agent business card · See how it works →](${base}badge.svg)](${share.value})`;
 }
 $("copy-badge").addEventListener("click", async (ev) => {
   const btn = ev.currentTarget;
