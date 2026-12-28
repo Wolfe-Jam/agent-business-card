@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "cards": [
     {
       "repo": "aaif-goose/goose",
@@ -40,7 +40,7 @@
       "claimed": false,
       "card": {
         "name": "GitHub",
-        "title": "MCP server · v2.4.1",
+        "title": "MCP server · v2.4.2",
         "oneLiner": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
         "description": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
         "domain": "github.com/github",
@@ -60,7 +60,7 @@
             "key": "about",
             "label": "About",
             "heading": "About",
-            "html": "<p class=\"lead\">Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/github/github-mcp-server\" target=\"_blank\" rel=\"noopener\">github/github-mcp-server</a></td></tr><tr><th>Version</th><td>v2.4.1</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>MCP Registry</th><td><code>io.github.github/github-mcp-server</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">github</span> <span class=\"tag\">mcp</span> <span class=\"tag\">mcp-server</span></td></tr></tbody></table>"
+            "html": "<p class=\"lead\">Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.</p><table class=\"kv\"><tbody><tr><th>Repository</th><td><a href=\"https://github.com/github/github-mcp-server\" target=\"_blank\" rel=\"noopener\">github/github-mcp-server</a></td></tr><tr><th>Version</th><td>v2.4.2</td></tr><tr><th>License</th><td>MIT</td></tr><tr><th>MCP Registry</th><td><code>io.github.github/github-mcp-server</code></td></tr><tr><th>Topics</th><td><span class=\"tag\">github</span> <span class=\"tag\">mcp</span> <span class=\"tag\">mcp-server</span></td></tr></tbody></table>"
           },
           {
             "key": "sources",
